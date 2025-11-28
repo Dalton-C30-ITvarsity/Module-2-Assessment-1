@@ -1,9 +1,10 @@
-/*===================== TOP HEADER*/
 body{
     padding: 0;
     margin: 0;
     font-family: Helvetica;
 }
+
+/*===================== TOP HEADER*/ 
 
 #header{
 position: fixed;
